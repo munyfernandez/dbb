@@ -220,7 +220,7 @@ tasks:
     - name: url # Base URL of the artifact repository.
       value: http://10.3.20.231:8081/artifactory # Example: "https://artifactory.example.com/artifactory" or "https://nexus.example.com"
     - name: repositoryName # Name of the repository within the artifact manager.
-      value: ${APPLICATION}-gitlabr-repo-local
+      value: ${APPLICATION}-github-actions-repo-local
 
   # build finalization
   - task: Finish
